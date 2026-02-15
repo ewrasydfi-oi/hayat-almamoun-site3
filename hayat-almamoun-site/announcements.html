@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script>
+    (function () {
+      var isGitHubPages = location.hostname.endsWith(".github.io");
+      var segments = location.pathname.split("/").filter(Boolean);
+      var basePath = "/";
+      if (isGitHubPages && segments.length > 0) {
+        basePath = "/" + segments[0] + "/";
+      }
+      document.write('<base href="' + basePath + '">');
+    })();
+  </script><title>Ø§Ù„ØªØ¨Ù„ÙŠØºØ§Øª</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <img src="./assets/logo.jpg" class="logo">
+      <h1>Ø§Ù„ØªØ¨Ù„ÙŠØºØ§Øª</h1>
+    </div>
+    <nav class="menu">
+      <a href="./index.html" class="btn">Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h3>ÙØªØ­ ØªØ³Ø¬ÙŠÙ„ Ø¯ÙØ¹Ø© Ø¬Ø¯ÙŠØ¯Ø©</h3>
+    <p>ØªÙ… ÙØªØ­ Ø§Ù„ØªØ³Ø¬ÙŠÙ„ Ù„Ø¯ÙˆØ±Ø§Øª Ø¬Ø¯ÙŠØ¯Ø© Ø¨Ø®ØµÙ… 50%.</p>
+  </div>
+</div>
+<div id="annPublic"></div>
+<script type="module" src="app.js"></script>
+<script src="js/fallback-announcements.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,126 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <script>
+    (function () {
+      var isGitHubPages = location.hostname.endsWith(".github.io");
+      var segments = location.pathname.split("/").filter(Boolean);
+      var basePath = "/";
+      if (isGitHubPages && segments.length > 0) {
+        basePath = "/" + segments[0] + "/";
+      }
+      document.write('<base href="' + basePath + '">');
+    })();
+  </script><title>Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ… - Ø­ÙŠØ§Ø© Ø§Ù„Ù…Ø§Ù…ÙˆÙ†</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <div class="logo">
+          <img src="./assets/logo.jpg" alt="Ø´Ø¹Ø§Ø± Ø­ÙŠØ§Ø© Ø§Ù„Ù…Ø§Ù…ÙˆÙ†">
+        </div>
+        <div>
+          <h1>Ø­ÙŠØ§Ø© Ø§Ù„Ù…Ø§Ù…ÙˆÙ†</h1>
+          <p>Ù„ÙˆØ­Ø© Ø§Ù„Ø¥Ø¯Ø§Ø±Ø©</p>
+        </div>
+      </a>
+
+      <nav class="menu">
+        <a href="./index.html" class="btn">Ø±Ø¬ÙˆØ¹ Ù„Ù„Ù…ÙˆÙ‚Ø¹</a>
+        <button id="logoutBtn" class="btn primary">ØªØ³Ø¬ÙŠÙ„ Ø®Ø±ÙˆØ¬</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <!-- âœ… Ù‚Ø³Ù… ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„ -->
+    <section class="card admin-card" id="loginBox">
+      <h2>ØªØ³Ø¬ÙŠÙ„ Ø¯Ø®ÙˆÙ„ Ø§Ù„Ø¥Ø¯Ù…Ù†</h2>
+      <p class="muted">Ù‡Ø°Ø§ Ø§Ù„Ù‚Ø³Ù… Ø®Ø§Øµ Ø¨Ø§Ù„Ø¥Ø¯Ø§Ø±Ø© ÙÙ‚Ø·.</p>
+
+      <div class="form-grid">
+        <label class="field">
+          <span>Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„</span>
+          <input id="email" type="email" placeholder="admin@example.com" autocomplete="username" />
+        </label>
+
+        <label class="field">
+          <span>ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±</span>
+          <input id="password" type="password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" autocomplete="current-password" />
+        </label>
+
+        <button id="loginBtn" class="btn primary wide">Ø¯Ø®ÙˆÙ„</button>
+        <p id="loginMsg" class="muted"></p>
+      </div>
+    </section>
+
+    <!-- âœ… Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ… (ØªØ¸Ù‡Ø± Ø¨Ø¹Ø¯ ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„) -->
+    <section class="card admin-card hidden" id="panel">
+      <h2>Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ…</h2>
+      <p class="muted">Ù‡Ù†Ø§ Ø±Ø§Ø­ ØªØ¶ÙŠÙ Ø§Ù„Ø¯ÙˆØ±Ø§Øª ÙˆØ§Ù„Ø¥Ø¹Ù„Ø§Ù†Ø§Øª (Ø±Ø­ Ù†Ø±Ø¨Ø·Ù‡Ø§ Ø¹Ù„Ù‰ Firebase Ø¨Ø§Ù„Ø®Ø·ÙˆØ© Ø§Ù„Ø¬Ø§ÙŠØ©).</p>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="courses">Ø§Ù„Ø¯ÙˆØ±Ø§Øª</button>
+        <button class="tab" data-tab="ann">Ø§Ù„Ø¥Ø¹Ù„Ø§Ù†Ø§Øª</button>
+      </div>
+
+      <!-- Ø¯ÙˆØ±Ø§Øª -->
+      <div class="tab-content" id="courses">
+        <div class="form-grid">
+          <label class="field">
+            <span>Ø§Ø³Ù… Ø§Ù„Ø¯ÙˆØ±Ø©</span>
+            <input id="courseTitle" type="text" placeholder="Ù…Ø«Ø§Ù„: Ø¯ÙˆØ±Ø© Ø£Ù…Ù† Ø³ÙŠØ¨Ø±Ø§Ù†ÙŠ" />
+          </label>
+
+          <label class="field">
+            <span>Ø§Ù„Ø³Ø¹Ø± / Ø§Ù„Ø®ØµÙ…</span>
+            <input id="coursePrice" type="text" placeholder="Ù…Ø«Ø§Ù„: Ø®ØµÙ… 50% Ø£Ùˆ 25,000" />
+          </label>
+
+          <label class="field wide">
+            <span>ÙˆØµÙ Ù…Ø®ØªØµØ±</span>
+            <textarea id="courseDesc" rows="3" placeholder="ØªÙØ§ØµÙŠÙ„ Ø¨Ø³ÙŠØ·Ø© Ø¹Ù† Ø§Ù„Ø¯ÙˆØ±Ø©..."></textarea>
+          </label>
+
+          <button id="addCourseBtn" class="btn primary">Ø¥Ø¶Ø§ÙØ© Ø¯ÙˆØ±Ø©</button>
+          <p class="muted">* Ø­Ø§Ù„ÙŠØ§Ù‹ Ø¥Ø¶Ø§ÙØ© ØªØ¬Ø±ÙŠØ¨ÙŠØ© (ØªÙ†Ø¹Ø±Ø¶ ØªØ­Øª). Ø¨Ø¹Ø¯ Ø´ÙˆÙŠ Ù†Ø®Ù„ÙŠÙ‡Ø§ ØªØ®Ø²Ù† Ø¨Ù€ Firebase.</p>
+        </div>
+
+        <div class="list" id="coursesList"></div>
+      </div>
+
+      <!-- Ø¥Ø¹Ù„Ø§Ù†Ø§Øª -->
+      <div class="tab-content hidden" id="ann">
+        <div class="form-grid">
+          <label class="field wide">
+            <span>Ù†Øµ Ø§Ù„Ø¥Ø¹Ù„Ø§Ù†</span>
+            <textarea id="annText" rows="3" placeholder="Ø§ÙƒØªØ¨ Ø¥Ø¹Ù„Ø§Ù† / ØªØ¨Ù„ÙŠØº..."></textarea>
+          </label>
+          <label class="field wide">
+            <span>&#1573;&#1590;&#1575;&#1601;&#1577; &#1605;&#1604;&#1601;&#1575;&#1578; &#1571;&#1608; &#1608;&#1587;&#1575;&#1574;&#1591;</span>
+            <input id="annMediaFiles" type="file" accept="*/*" multiple />
+          </label>
+          <button id="addAnnBtn" class="btn primary wide">&#1606;&#1588;&#1585; &#1573;&#1593;&#1604;&#1575;&#1606;</button>
+          <p class="muted wide">* Ø­Ø§Ù„ÙŠØ§Ù‹ ØªØ¬Ø±ÙŠØ¨ÙŠ (ØªÙ†Ø¹Ø±Ø¶ ØªØ­Øª). Ø¨Ø¹Ø¯ Ø´ÙˆÙŠ Ù†Ø®Ø²Ù† Ø¨Ù€ Firebase.</p>
+        </div>
+
+        <div class="list" id="annList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Ù…Ù„ÙØ§Øª Ø§Ù„Ø¬Ø§ÙØ§Ø³ÙƒØ±Ø¨Øª -->
+  <script type="module" src="admin.js"></script>
+  <script src="js/fallback-announcements.js"></script>
+  </body>
+</html>
+
+
+
+
